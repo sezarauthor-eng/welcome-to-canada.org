@@ -1,0 +1,43 @@
+.job-studio{background:#e8efe5;padding:88px 0 96px}
+.hero{grid-template-columns:minmax(0,1fr);background-color:var(--green);background-image:linear-gradient(90deg,rgba(9,37,37,.91) 0%,rgba(15,52,51,.79) 48%,rgba(14,43,43,.34) 100%),url("canadian-lake.png");background-position:center,center 53%;background-size:cover}
+.hero-copy{max-width:760px}
+.hero-art{display:none}
+.path-home{background-color:var(--green);background-image:linear-gradient(0deg,rgba(14,48,46,.96) 0%,rgba(14,48,46,.80) 60%,rgba(14,48,46,.63) 100%),url("canadian-lake.png");background-position:center,center 72%;background-size:cover;border-color:transparent;color:#f7f5ed}
+.path-home h3,.path-home>p,.path-home .path-tag,.path-home .text-link{color:#f7f5ed}
+.path-home .mini-lessons span{background:#ffffff22;color:#f7f5ed}
+.path-home .text-link{color:var(--lime)}
+.studio-heading{display:grid;grid-template-columns:1fr .72fr;gap:8%;align-items:end;margin-bottom:34px}
+.studio-heading h2{font-family:Manrope,sans-serif;font-size:clamp(40px,4.5vw,58px);line-height:1.05;letter-spacing:-2.3px;margin:0 0 12px;color:var(--ink)}
+.studio-heading>div:first-child>p:last-child{margin:0;color:#5f706b;font-size:14px;max-width:520px}
+.studio-heading .eyebrow{color:#63806c;margin-bottom:13px}
+.progress-card{background:#f9faf5;padding:18px 20px;border-radius:7px;border:1px solid #dbe4d9}
+.progress-top{display:flex;justify-content:space-between;gap:12px;color:#74847b;font-size:9px;letter-spacing:1.3px;font-weight:800}
+.progress-top strong{font-size:11px;color:var(--green);letter-spacing:0}
+.progress-track{height:7px;background:#e0e8dd;border-radius:99px;margin:12px 0 10px;overflow:hidden}
+.progress-track span{display:block;width:0;height:100%;background:#608b67;border-radius:inherit;transition:width .25s}
+.progress-card small{color:#74817b;font-size:10px;line-height:1.5;display:block}
+.studio-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.lesson-card{background:#fffefa;border:1px solid #dfe7dd;border-radius:7px;padding:22px 22px 19px;display:flex;flex-direction:column;min-height:350px;box-shadow:0 5px 18px #123b3b08}
+.lesson-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:21px}
+.lesson-number{font-family:Manrope,sans-serif;font-size:22px;font-weight:800;letter-spacing:-1px;color:#63816b}
+.lesson-duration{font-size:8px;letter-spacing:1.4px;color:#88958d;font-weight:800}
+.lesson-card h3,.coach-note h3{font-family:Manrope,sans-serif;font-size:18px;line-height:1.25;letter-spacing:-.5px;margin:0 0 9px}
+.lesson-card>p{font-size:11px;line-height:1.65;color:#677771;margin:0 0 16px}
+.lesson-task{border-left:2px solid #9fb89b;background:#f2f5ed;padding:10px 11px;margin:0 0 13px;display:grid;gap:4px}
+.lesson-task b{font-size:9px;letter-spacing:1px;text-transform:uppercase;color:#54745c}
+.lesson-task span{font-size:10px;line-height:1.5;color:#556660}
+.lesson-link{font-size:10px;line-height:1.45;font-weight:800;color:#245c4d;text-decoration:none;margin:0 0 15px}
+.lesson-link:hover,.coach-note a:hover{text-decoration:underline}
+.lesson-done{display:flex;align-items:center;gap:8px;border-top:1px solid #e6ebe3;padding-top:13px;margin-top:auto;font-size:10px;color:#586b62;font-weight:700;cursor:pointer}
+.lesson-done input{accent-color:#37674f;width:15px;height:15px;margin:0}
+.lesson-card.is-done{border-color:#8eaf8f;background:#f4f8f0}
+.lesson-card.is-done .lesson-number{color:#a3b39b}
+.coach-note{background:var(--green);border-radius:7px;padding:25px;color:#f7f5ed;display:flex;flex-direction:column;justify-content:center;min-height:275px}
+.coach-star{font-size:25px;color:var(--lime);margin-bottom:16px}
+.coach-note h3{font-size:22px;max-width:240px}
+.coach-note p{font-size:11px;line-height:1.7;color:#d3e0d9;margin:0 0 16px}
+.coach-note a{font-size:10px;line-height:1.5;font-weight:700;color:var(--lime);text-decoration:none;margin-top:auto}
+html[dir="rtl"] .studio-heading,html[dir="rtl"] .lesson-card,html[dir="rtl"] .coach-note{text-align:right;direction:rtl}
+html[dir="rtl"] .lesson-task{direction:rtl;border-left:0;border-right:2px solid #9fb89b}
+@media(max-width:850px){.studio-heading{grid-template-columns:1fr;gap:24px}.studio-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.coach-note{min-height:240px}}
+@media(max-width:590px){.job-studio{padding:64px 0 70px}.studio-heading h2{font-size:42px}.studio-grid{grid-template-columns:1fr}.lesson-card{min-height:auto}.lesson-done{margin-top:8px}}
