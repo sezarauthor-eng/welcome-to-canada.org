@@ -16,6 +16,8 @@ function setLanguage(language) {
   languageToggle.textContent = language === 'en' ? 'عربي' : 'English';
   languageToggle.setAttribute('aria-label', language === 'en' ? 'Switch to Arabic' : 'Switch to English');
   updateJobProgress();
+  updatePlanProgress();
+  updateResourceFinder();
 }
 
 languageToggle.addEventListener('click', () => setLanguage(currentLanguage === 'en' ? 'ar' : 'en'));
@@ -86,3 +88,78 @@ jobChecks.forEach((checkbox) => {
   });
 });
 updateJobProgress();
+
+const planChecks = [...document.querySelectorAll('.plan-check')];
+const planCount = document.getElementById('planCount');
+const planBar = document.getElementById('planBar');
+const planMessage = document.getElementById('planMessage');
+const planStorageKey = 'pathwaysCanadaFirstMonthPlanV1';
+
+function readCompletedPlanSteps() {
+  try {
+    return JSON.parse(localStorage.getItem(planStorageKey) || '[]');
+  } catch {
+    return [];
+  }
+}
+
+function updatePlanProgress() {
+  if (!planCount || !planBar || !planMessage) return;
+  const completed = planChecks.filter((checkbox) => checkbox.checked).length;
+  planCount.textContent = `${completed} / ${planChecks.length}`;
+  planBar.style.width = `${planChecks.length ? (completed / planChecks.length) * 100 : 0}%`;
+  planMessage.textContent = completed === planChecks.length
+    ? (currentLanguage === 'en' ? 'Checklist complete. Keep this plan and update it as your needs change.' : 'اكتملت القائمة. احتفظ بالخطة وحدّثها إذا تغيرت احتياجاتك.')
+    : (currentLanguage === 'en' ? 'Your progress is saved only in this browser.' : 'يُحفظ تقدمك في هذا المتصفح فقط.');
+}
+
+const completedPlanSteps = readCompletedPlanSteps();
+planChecks.forEach((checkbox) => {
+  checkbox.checked = completedPlanSteps.includes(checkbox.dataset.plan);
+  checkbox.closest('.plan-card').classList.toggle('is-done', checkbox.checked);
+  checkbox.addEventListener('change', () => {
+    checkbox.closest('.plan-card').classList.toggle('is-done', checkbox.checked);
+    const nextCompleted = planChecks.filter((item) => item.checked).map((item) => item.dataset.plan);
+    try {
+      localStorage.setItem(planStorageKey, JSON.stringify(nextCompleted));
+    } catch {
+      // The checklist remains usable for this visit if browser storage is unavailable.
+    }
+    updatePlanProgress();
+  });
+});
+updatePlanProgress();
+document.getElementById('printPlan').addEventListener('click', () => window.print());
+
+const resourceCards = [...document.querySelectorAll('.resource-tile')];
+const resourceSearch = document.getElementById('resourceSearch');
+const resourceEmpty = document.getElementById('resourceEmpty');
+const resourceFilters = [...document.querySelectorAll('.resource-filter')];
+let activeResourceFilter = 'all';
+
+function updateResourceFinder() {
+  if (!resourceSearch || !resourceEmpty) return;
+  const query = resourceSearch.value.trim().toLocaleLowerCase();
+  let visible = 0;
+  resourceCards.forEach((card) => {
+    const matchesFilter = activeResourceFilter === 'all' || card.dataset.topic === activeResourceFilter;
+    const matchesSearch = !query || card.textContent.toLocaleLowerCase().includes(query);
+    card.hidden = !(matchesFilter && matchesSearch);
+    if (!card.hidden) visible += 1;
+  });
+  resourceEmpty.hidden = visible > 0;
+}
+
+resourceFilters.forEach((button) => {
+  button.addEventListener('click', () => {
+    activeResourceFilter = button.dataset.filter;
+    resourceFilters.forEach((item) => {
+      const isActive = item === button;
+      item.classList.toggle('is-active', isActive);
+      item.setAttribute('aria-pressed', String(isActive));
+    });
+    updateResourceFinder();
+  });
+});
+resourceSearch.addEventListener('input', updateResourceFinder);
+updateResourceFinder();
