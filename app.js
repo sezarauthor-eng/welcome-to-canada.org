@@ -17,7 +17,7 @@ function applyTheme(theme) {
   themeToggle.setAttribute('aria-label', currentLanguage === 'en'
     ? (isDark ? 'Switch to light mode' : 'Switch to dark mode')
     : (isDark ? 'التبديل إلى الوضع الفاتح' : 'التبديل إلى الوضع الداكن'));
-  document.querySelector('meta[name="theme-color"]')?.setAttribute('content', isDark ? '#10162a' : '#263677');
+  document.querySelector('meta[name="theme-color"]')?.setAttribute('content', isDark ? '#10162a' : '#132735');
 }
 
 let savedTheme = 'light';

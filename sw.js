@@ -1,10 +1,8 @@
-const CACHE_NAME = 'pathways-canada-shell-v3';
+const CACHE_NAME = 'pathways-canada-shell-v4';
 const APP_SHELL = [
   './',
   './index.html',
-  './styles.css',
-  './studio.css',
-  './modern.css',
+  './redesign.css',
   './app.js',
   './canadian-lake.png',
   './icon.svg',
