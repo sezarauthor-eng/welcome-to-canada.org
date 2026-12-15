@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sezarauthor-eng.github.io/pathways-canada/sitemap.xml

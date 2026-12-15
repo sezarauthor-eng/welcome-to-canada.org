@@ -3,28 +3,48 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#123b3b">
+  <meta name="theme-color" content="#263677">
   <meta name="description" content="A practical English and Arabic guide to jobs, housing and settlement services for newcomers across Canada.">
+  <meta property="og:title" content="Pathways Canada — Newcomer Guide">
+  <meta property="og:description" content="Practical English and Arabic guidance for finding work, housing and trusted newcomer services across Canada.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://sezarauthor-eng.github.io/pathways-canada/">
+  <meta property="og:image" content="https://sezarauthor-eng.github.io/pathways-canada/canadian-lake.png">
+  <link rel="canonical" href="https://sezarauthor-eng.github.io/pathways-canada/">
   <title>Pathways Canada — Newcomer Guide</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="icon" href="icon-192.png" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="icon-192.png">
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="studio.css">
+  <link rel="stylesheet" href="modern.css">
+  <script type="application/ld+json">
+    {"@context":"https://schema.org","@type":"WebSite","name":"Pathways Canada","url":"https://sezarauthor-eng.github.io/pathways-canada/","description":"A practical English and Arabic guide to newcomer job, housing and settlement resources across Canada.","inLanguage":["en","ar"]}
+  </script>
 </head>
 <body>
   <a class="skip-link" href="#main" data-en="Skip to content" data-ar="تخطَّ إلى المحتوى">Skip to content</a>
+  <div class="scroll-progress" aria-hidden="true"><span id="scrollProgress"></span></div>
   <header class="site-header">
     <a class="brand" href="#top" aria-label="Pathways Canada home">
       <span class="brand-mark" aria-hidden="true">P</span>
       <span>pathways<span class="brand-light">canada</span></span>
     </a>
-    <nav class="main-nav" aria-label="Main navigation">
+    <nav class="main-nav" id="mainNav" aria-label="Main navigation">
       <a href="#work" data-en="Find work" data-ar="ابحث عن عمل">Find work</a>
       <a href="#job-studio" data-en="Job training" data-ar="التدريب الوظيفي">Job training</a>
       <a href="#resource-hub" data-en="Resources" data-ar="الموارد">Resources</a>
+      <a href="#communities" data-en="Communities" data-ar="الجاليات">Communities</a>
       <a href="#housing" data-en="Find housing" data-ar="ابحث عن سكن">Find housing</a>
       <a href="#first-month" data-en="30-day plan" data-ar="خطة ٣٠ يوماً">30-day plan</a>
       <a href="#services" data-en="Get settled" data-ar="ابدأ الاستقرار">Get settled</a>
     </nav>
-    <button class="language-toggle" id="languageToggle" type="button" aria-label="Switch language">عربي</button>
+    <div class="header-actions">
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark mode" title="Switch theme"><span aria-hidden="true">◐</span></button>
+      <button class="language-toggle" id="languageToggle" type="button" aria-label="Switch language">عربي</button>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mainNav"><span></span><span></span><span></span></button>
+    </div>
   </header>
 
   <main id="main">
@@ -34,6 +54,7 @@
         <h1 data-en="Build your next chapter in Canada." data-ar="ابدأ فصلك الجديد في كندا.">Build your next chapter in Canada.</h1>
         <p class="hero-lede" data-en="Practical, trusted guidance for newcomers—designed with Sudanese communities in mind, and open to everyone." data-ar="إرشادات عملية وموثوقة للقادمين الجدد—مع مراعاة احتياجات الجاليات السودانية، وهي متاحة للجميع.">Practical, trusted guidance for newcomers—designed with Sudanese communities in mind, and open to everyone.</p>
         <a class="button button-light" href="#start" data-en="Make a starting plan" data-ar="أنشئ خطة بداية">Make a starting plan <span aria-hidden="true">↘</span></a>
+        <button class="button button-install" id="installButton" type="button" hidden data-en="Install the guide" data-ar="ثبّت الدليل">Install the guide</button>
         <div class="trust-note"><span class="trust-dot"></span><span data-en="Clear steps. Trusted sources. Your information stays with you." data-ar="خطوات واضحة. مصادر موثوقة. معلوماتك تبقى معك.">Clear steps. Trusted sources. Your information stays with you.</span></div>
       </div>
       <div class="hero-art" aria-hidden="true">
@@ -64,6 +85,29 @@
         </div>
         <p class="planner-hint" id="locationHint" data-en="We’ll take you to Canada’s official newcomer service finder." data-ar="سننقلك إلى أداة الحكومة الكندية الرسمية للعثور على خدمات القادمين الجدد.">We’ll take you to Canada’s official newcomer service finder.</p>
       </div>
+    </section>
+
+    <section class="community-section section-wrap" id="communities">
+      <div class="hub-heading"><div><p class="eyebrow eyebrow-dark" data-en="Find people who understand your journey" data-ar="تواصل مع أشخاص يفهمون رحلتك">Find people who understand your journey</p><h2 data-en="Your community, your next step." data-ar="جاليتك، وخطوتك التالية.">Your community, your next step.</h2><p data-en="Start with Sudanese, Arab, and African Canadian networks. Choose your province to find nearby groups and employment support. Community links open public searches; check each group’s rules and verify advice before acting." data-ar="ابدأ بشبكات السودانيين والعرب والأفارقة في كندا. اختر مقاطعتك للعثور على مجموعات قريبة ودعم التوظيف. تفتح روابط الجاليات عمليات بحث عامة؛ راجع قواعد كل مجموعة وتحقق من النصائح قبل العمل بها.">Start with Sudanese, Arab, and African Canadian networks. Choose your province to find nearby groups and employment support. Community links open public searches; check each group’s rules and verify advice before acting.</p></div><span class="community-mark" aria-hidden="true">✳</span></div>
+      <div class="community-controls">
+        <label for="communityProvince" data-en="Choose your province or territory" data-ar="اختر المقاطعة أو الإقليم">Choose your province or territory</label>
+        <select id="communityProvince" aria-label="Choose province or territory for community and job links"><option value="" data-en="Canada-wide" data-ar="كل كندا">Canada-wide</option><option>Alberta</option><option>British Columbia</option><option>Manitoba</option><option>New Brunswick</option><option>Newfoundland and Labrador</option><option>Northwest Territories</option><option>Nova Scotia</option><option>Nunavut</option><option>Ontario</option><option>Prince Edward Island</option><option>Quebec</option><option>Saskatchewan</option><option>Yukon</option></select>
+      </div>
+      <div class="community-grid">
+        <article class="community-card community-sudan"><span class="community-label" data-en="START HERE · SUDANESE" data-ar="ابدأ هنا · السودانيون">START HERE · SUDANESE</span><h3 data-en="Sudanese Canadian community" data-ar="الجالية السودانية الكندية">Sudanese Canadian community</h3><p data-en="Connect with national and local Sudanese organizations, cultural events, and peer networks." data-ar="تواصل مع منظمات سودانية وطنية ومحلية وفعاليات ثقافية وشبكات مجتمعية.">Connect with national and local Sudanese organizations, cultural events, and peer networks.</p><div class="community-links"><a href="https://sccassociation.ca/" target="_blank" rel="noopener" data-en="Sudanese Canadian Communities Association ↗" data-ar="اتحاد الجاليات السودانية الكندية ↗">Sudanese Canadian Communities Association ↗</a><a href="https://scao.ca/" target="_blank" rel="noopener" data-en="Sudanese Canadian Association of Ottawa ↗" data-ar="الجمعية السودانية الكندية في أوتاوا ↗">Sudanese Canadian Association of Ottawa ↗</a><a class="facebook-link" data-community-search="Sudanese Canadian community" href="https://www.facebook.com/search/groups/?q=Sudanese%20in%20Canada" target="_blank" rel="noopener">Find Sudanese Facebook groups ↗</a></div></article>
+        <article class="community-card community-arab"><span class="community-label" data-en="ARAB CANADIAN NETWORKS" data-ar="شبكات العرب في كندا">ARAB CANADIAN NETWORKS</span><h3 data-en="Arab Canadian community" data-ar="الجالية العربية الكندية">Arab Canadian community</h3><p data-en="Explore Arab-led community resources and local Arabic-speaking networks across Canada." data-ar="استكشف موارد الجاليات العربية وشبكات الناطقين بالعربية في كندا.">Explore Arab-led community resources and local Arabic-speaking networks across Canada.</p><div class="community-links"><a href="https://cainstitute.ca/community/" target="_blank" rel="noopener" data-en="Canadian Arab Institute community resources ↗" data-ar="موارد الجالية من المعهد العربي الكندي ↗">Canadian Arab Institute community resources ↗</a><a class="facebook-link" data-community-search="Arab Canadian community" href="https://www.facebook.com/search/groups/?q=Arab%20Canadians%20in%20Canada" target="_blank" rel="noopener">Find Arab Canadian Facebook groups ↗</a><a class="facebook-link" data-community-search="Arabic speaking newcomers" href="https://www.facebook.com/search/pages/?q=Arabic%20newcomers%20Canada" target="_blank" rel="noopener">Find Arabic community pages ↗</a></div></article>
+        <article class="community-card community-african"><span class="community-label" data-en="AFRICAN & DIASPORA NETWORKS" data-ar="الشبكات الأفريقية وشبكات الشتات">AFRICAN & DIASPORA NETWORKS</span><h3 data-en="African Canadian community" data-ar="الجالية الأفريقية الكندية">African Canadian community</h3><p data-en="Find culturally responsive newcomer support and connect with African and diaspora networks." data-ar="اعثر على دعم مناسب للقادمين الجدد وتواصل مع الشبكات الأفريقية وشبكات الشتات.">Find culturally responsive newcomer support and connect with African and diaspora networks.</p><div class="community-links"><a href="https://africancommunityservices.org/programs-and-services" target="_blank" rel="noopener" data-en="African Community Services of Peel ↗" data-ar="خدمات الجالية الأفريقية في بيل ↗">African Community Services of Peel ↗</a><a class="facebook-link" data-community-search="African Canadian community" href="https://www.facebook.com/search/groups/?q=African%20community%20in%20Canada" target="_blank" rel="noopener">Find African Canadian Facebook groups ↗</a><a class="facebook-link" data-community-search="African newcomers" href="https://www.facebook.com/search/pages/?q=African%20newcomers%20Canada" target="_blank" rel="noopener">Find African community pages ↗</a></div></article>
+      </div>
+      <form class="nationality-finder" id="nationalityFinder">
+        <div><span class="community-label" data-en="MORE COMMUNITIES · ALL BACKGROUNDS WELCOME" data-ar="جاليات أخرى · الجميع مرحب بهم">MORE COMMUNITIES · ALL BACKGROUNDS WELCOME</span><h3 data-en="Find a community by nationality" data-ar="اعثر على جالية حسب الجنسية">Find a community by nationality</h3><p data-en="Search for your nationality’s community groups and organizations in Canada. Try Somali, Eritrean, Nigerian, Syrian, Filipino, Ukrainian, or any other community. Your query is sent to Facebook or Google when you choose a search link; this page does not save it." data-ar="ابحث عن مجموعات ومنظمات أبناء جنسيتك في كندا. جرّب الصومالية أو الإريترية أو النيجيرية أو السورية أو الفلبينية أو الأوكرانية أو أي جالية أخرى. يُرسل بحثك إلى فيسبوك أو Google عند اختيار رابط البحث؛ ولا تحفظ هذه الصفحة البحث.">Search for your nationality’s community groups and organizations in Canada. Try Somali, Eritrean, Nigerian, Syrian, Filipino, Ukrainian, or any other community. Your query is sent to Facebook or Google when you choose a search link; this page does not save it.</p></div>
+        <div class="nationality-search"><label class="visually-hidden" for="nationalityInput" data-en="Nationality or community" data-ar="الجنسية أو الجالية">Nationality or community</label><input id="nationalityInput" type="search" required maxlength="60" placeholder="e.g., Somali, Nigerian, Syrian…" data-placeholder-en="e.g., Somali, Nigerian, Syrian…" data-placeholder-ar="مثال: صومالية، نيجيرية، سورية…"><button class="button button-dark" type="submit" data-en="Find my community ↗" data-ar="اعثر على جاليتي ↗">Find my community ↗</button></div>
+        <div class="nationality-results" id="nationalityResults" aria-live="polite"></div>
+      </form>
+      <div class="community-lower-grid">
+        <div class="institution-card"><span class="community-label" data-en="JOB TRAINING & CAREER HELP" data-ar="التدريب الوظيفي والدعم المهني">JOB TRAINING & CAREER HELP</span><h3 data-en="Find a local employment service" data-ar="اعثر على خدمة توظيف محلية">Find a local employment service</h3><p data-en="Start with free newcomer services, then check the official training and job-support directory for your province. Programs and eligibility vary by location." data-ar="ابدأ بخدمات القادمين الجدد المجانية، ثم تحقق من دليل التدريب ودعم التوظيف الرسمي في مقاطعتك. تختلف البرامج والأهلية حسب المكان.">Start with free newcomer services, then check the official training and job-support directory for your province. Programs and eligibility vary by location.</p><div class="institution-actions"><a class="button button-dark" href="https://ircc.canada.ca/english/newcomers/services/index.asp" target="_blank" rel="noopener" data-en="Find free newcomer services ↗" data-ar="اعثر على خدمات مجانية للقادمين الجدد ↗">Find free newcomer services ↗</a><button class="button button-outline" id="findJobTraining" type="button" data-en="Search training near me ↗" data-ar="ابحث عن تدريب قريب ↗">Search training near me ↗</button></div><p class="community-hint" id="trainingHint" data-en="Select a province above to make the search more specific." data-ar="اختر مقاطعتك أعلاه لتحديد البحث بشكل أدق.">Select a province above to make the search more specific.</p></div>
+        <div class="quick-institutions"><span class="community-label" data-en="GOVERNMENT & CAREER DIRECTORIES" data-ar="أدلة حكومية ومهنية">GOVERNMENT & CAREER DIRECTORIES</span><a href="https://www.jobbank.gc.ca/landing-newcomers-seekers.xhtml" target="_blank" rel="noopener"><b data-en="Job Bank for newcomers" data-ar="بنك الوظائف للقادمين الجدد">Job Bank for newcomers</b><span data-en="Job search and newcomer tools across Canada ↗" data-ar="البحث عن عمل وأدوات للقادمين الجدد في كندا ↗">Job search and newcomer tools across Canada ↗</span></a><a href="https://alis.alberta.ca/occinfo/employment-and-training-services/" target="_blank" rel="noopener"><b data-en="Alberta employment and training directory" data-ar="دليل التوظيف والتدريب في ألبرتا">Alberta employment and training directory</b><span data-en="Search free local programs and services ↗" data-ar="ابحث عن برامج وخدمات محلية مجانية ↗">Search free local programs and services ↗</span></a><a href="https://www.ontario.ca/page/get-skills-training" target="_blank" rel="noopener"><b data-en="Ontario skills training" data-ar="التدريب على المهارات في أونتاريو">Ontario skills training</b><span data-en="Find training and job experience options ↗" data-ar="اعثر على التدريب وفرص الخبرة العملية ↗">Find training and job experience options ↗</span></a><a href="https://www.workbc.ca/plan-career/inclusive-career-resources/newcomers-bc" target="_blank" rel="noopener"><b data-en="WorkBC newcomer career resources" data-ar="موارد WorkBC المهنية للقادمين الجدد">WorkBC newcomer career resources</b><span data-en="Employment planning, training, and work experience ↗" data-ar="التخطيط المهني والتدريب والخبرة العملية ↗">Employment planning, training, and work experience ↗</span></a></div>
+      </div>
+      <p class="community-disclaimer" data-en="Facebook results are managed by Meta and community members, not Pathways Canada. Never pay a recruiter to guarantee a job, and don’t post identity documents, banking details, or immigration papers in public groups." data-ar="تدير Meta وأعضاء الجاليات نتائج فيسبوك، وليس Pathways Canada. لا تدفع لموظف توظيف مقابل ضمان وظيفة، ولا تنشر وثائق الهوية أو بيانات البنك أو أوراق الهجرة في المجموعات العامة.">Facebook results are managed by Meta and community members, not Pathways Canada. Never pay a recruiter to guarantee a job, and don’t post identity documents, banking details, or immigration papers in public groups.</p>
     </section>
 
     <section class="plan-section" id="first-month">
@@ -208,6 +252,7 @@
     <div class="footer-links"><a href="https://www.canada.ca/en/immigration-refugees-citizenship/campaigns/newcomers.html" target="_blank" rel="noopener" data-en="Canada.ca newcomer hub" data-ar="بوابة القادمين الجدد Canada.ca">Canada.ca newcomer hub</a><a href="https://www.jobbank.gc.ca/landing-newcomers-seekers.xhtml" target="_blank" rel="noopener" data-en="Job Bank for newcomers" data-ar="بنك الوظائف للقادمين الجدد">Job Bank for newcomers</a><a href="https://ircc.canada.ca/english/newcomers/services/" target="_blank" rel="noopener" data-en="Local settlement services" data-ar="خدمات الاستقرار المحلية">Local settlement services</a></div>
     <div class="footer-note"><span data-en="Independent community guide · Not a government website" data-ar="دليل مجتمعي مستقل · ليس موقعاً حكومياً">Independent community guide · Not a government website</span><span>© 2026 Pathways Canada</span></div>
   </footer>
+  <button class="back-to-top" id="backToTop" type="button" aria-label="Back to top" title="Back to top">↑</button>
   <script src="app.js"></script>
 </body>
 </html>
